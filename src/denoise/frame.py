@@ -1,4 +1,3 @@
-import OpenEXR
 from dataclasses import dataclass
 import numpy as np
 
@@ -13,6 +12,7 @@ class Frame:
     light: dict[str, np.ndarray]
     color: dict[str, np.ndarray]
     other: dict[str, np.ndarray]
+    combined: np.ndarray
     depth: np.ndarray
     albedo: np.ndarray
     normal: np.ndarray
